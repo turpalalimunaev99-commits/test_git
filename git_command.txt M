@@ -1,0 +1,9 @@
+git confing --global user.email "turpalalimunaev99"
+
+git confing --global user.password "Munaev.t95"
+
+git add main.py
+
+git commit -m "first init my project"
+
+git systemgi
